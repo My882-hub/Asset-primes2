@@ -8,7 +8,7 @@ Upload, UserRound, Wallet, X, Zap
 } from "lucide-react";
 import "./styles.css";
 
-const DEPOSIT_ADDRESS = "TNRskb6F3yqR3kPoBYZuRfzMwUfJfDpDML";
+const DEPOSIT_ADDRESS = "TJNnk3RngwjZKajbvjkZ9pU8UYau3FHZno";
 const ADMIN_USER = "admin";
 const ADMIN_PASS = "buxvo123";
 
